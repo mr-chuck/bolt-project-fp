@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-burgundy: #800020;
+  --color-burgundy-dark: #600018;
+}
+
+.bg-burgundy {
+  background-color: var(--color-burgundy);
+}
+
+.text-burgundy {
+  color: var(--color-burgundy);
+}
+
+.hover\:bg-burgundy-dark:hover {
+  background-color: var(--color-burgundy-dark);
+}
+
+.focus\:ring-burgundy:focus {
+  --tw-ring-color: var(--color-burgundy);
+}
+
+.border-burgundy {
+  border-color: var(--color-burgundy);
+}
